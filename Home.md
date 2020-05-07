@@ -1,1 +1,1 @@
-[Get started!](Installation)
+[Get started by installing Dockie](Installation)
