@@ -1,1 +1,1 @@
-Welcome to the dockie wiki!
+[Get started!](Installation)
