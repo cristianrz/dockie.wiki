@@ -17,3 +17,5 @@ $ ./configure
 $ make
 $ make install
 ```
+
+Next: [Usage](Usage)
