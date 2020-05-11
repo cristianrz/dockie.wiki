@@ -1,10 +1,10 @@
 # Quick installation (default options)
 
-* Get the latest release from the
+* Get the latest stable release from the
 [releases pages](https://github.com/cristianrz/dockie/releases).
 * Unzip the contents
-* Place them:
-	* In an already existing directory in your path (`echo $PATH`) or
+* Place dockie and the contents of the contrib directory
+	* in an already existing directory in your path (`echo $PATH`) or
 	* wherever you want and add that directory to your PATH (e.g.
 `export PATH="$HOME/bin:PATH"`).
 
