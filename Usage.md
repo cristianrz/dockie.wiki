@@ -3,65 +3,70 @@ Get a remote root filesystem containing Alpine Linux from the
 set it up and chroot into it with a single command:
 
 ```
-$ dockie run --name my_alpine alpine /bin/sh -l
+$ dockie run --name my_alpine alpine:3.11 /bin/sh
+[...]
+(bdf6d5c8bd01) localhost:~#
 ```
 
 now we are inside alpine, lets print something and leave:
 
 ```
-root@my_alpine / # date
-Tue  5 May 12:57:05 BST 2020
-root@my_alpine / # exit
+(bdf6d5c8bd01) localhost:~# date
+Mon May 11 16:29:23 UTC 2020
+(bdf6d5c8bd01) localhost:~# exit
+$
 ```
 
-let's also get a Void Linux one:
+let's also get a Void Linux one without using it for now:
 
 ```
-$ dockie run --name my_void void /bin/bash -l
+$ dockie run --name my_void voidlinux:current
 ```
 
-see which we got so far:
+see what we got so far:
 
 ```
 $ dockie ps
-ROOTFS ID      IMAGE          CREATED                  NAME
-e322828157cd   alpine         2020-04-27 19:10:00      my_alpine
-b8db93b41e83   void           2020-04-27 19:11:00      my_void
+ROOTFS ID     IMAGE               CREATED              NAME
+10bb67ac8c79  voidlinux:current   2020-05-11 17:30:42  my_void
+bdf6d5c8bd01  alpine:3.11         2020-05-11 17:28:16  my_alpine
 ```
 
 and now delete them both:
 
 ```
-$ dockie rm my_alpine my_void
+$ dockie rm 10bb67ac8c79
+$ dockie rm bdf6d5c8bd01
 ```
 
 but the images remain available locally in case you want to use them again:
 
 ```
 $ dockie images
-void
-alpine
+REPOSITORY          CREATED               SIZE
+alpine:3.11         2020-05-11 17:28:16   7.9MB
+voidlinux:current   2020-05-11 17:30:42   230MB
 ```
 
-you can also delete them
+we can also delete them
 
 ```
-$ dockie image rm void
-$ dockie images
-alpine
+$ dockie image rm alpine:3.11
+$ dockie image rm voidlinux:current
 ```
 
-Also, all the most used Docker commands are available:
+Also, all the most used Docker subcommands are available:
 
 | **Command** | **Description**                        |
 | ---         | ---                                    |
 | `exec`      | Run a command in a root filesystem     |
 | `images`    | List images                            |
 | `ls`        | List root filesystems                  |
+| `import`    | Import the contents from a tarball to create an image |
 | `pull`      | Pull an image                          |
 | `rm`        | Remove one or more root filesystems    |
 | `run`       | Run a command in a new root filesystem |
-| `search`    | Search the image server                |
+| `search`    | Search the image server for new images |
 
 For more information on a command:
 
