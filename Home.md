@@ -54,9 +54,7 @@ $ dockie ps
 ROOTFS ID     IMAGE               CREATED              NAME
 10bb67ac8c79  voidlinux:current   2020-05-11 17:30:42  my_void
 bdf6d5c8bd01  alpine:3.11         2020-05-11 17:28:16  my_alpine
-```1. [Installation](Installation)
-1. [Usage](Usage)
-
+```
 
 and now delete them both:
 
