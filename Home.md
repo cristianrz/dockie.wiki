@@ -41,7 +41,7 @@ Mon May 11 16:29:23 UTC 2020
 $
 ```
 
-You can find what images depending on which version of Dockie you are using:
+You can find what images are available depending on which version of Dockie you are using:
 
 ```
 $ dockie search
