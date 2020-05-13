@@ -41,7 +41,16 @@ Mon May 11 16:29:23 UTC 2020
 $
 ```
 
-let's also get a Void Linux one without using it for now:
+You can find what images depending on which version of Dockie you are using:
+
+```
+$ dockie search
+https://images.linuxcontainers.org/images
+```
+
+The previous command will point you to the URL from where Dockie is pulling the images. You can check the available images from the browser. 
+ 
+Having said that, let's now get a Void Linux current image without using it for now:
 
 ```
 $ dockie run --name my_void voidlinux:current
