@@ -22,8 +22,7 @@ $ make install
 
 # Usage
 
-Get a remote root filesystem containing Alpine Linux from the
-[Dockie hub](https://github.com/cristianrz/dockie-hub/tree/master/library),
+Get a remote root filesystem containing Alpine Linux
 set it up and chroot into it with a single command:
 
 ```
