@@ -15,7 +15,7 @@
 ```
 $ git clone https://github.com/cristianrz/dockie.git
 $ cd dockie
-$ ./INSTALL
+$ ./configure && make && make install
 ```
 
 # Usage
