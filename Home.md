@@ -6,8 +6,8 @@
 
 There are two installation methods:
 
-* AppImage: the recommended installation method if you have a 64 bit processor (which you are most likely).
-* From source: if you are using Android, a 32-bit processor or any other obscure device.
+* [AppImage](https://github.com/cristianrz/dockie/wiki#appimage-only-x86_64): the recommended installation method if you have a 64 bit processor (which you are most likely).
+* [From source](https://github.com/cristianrz/dockie/wiki#all-architectures): if you are using Android, a 32-bit processor or any other obscure device.
 
 ## AppImage (only x86_64)
 
