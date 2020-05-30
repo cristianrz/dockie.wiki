@@ -24,18 +24,18 @@ For Ubuntu/Debian, this would be:
 
 ```
 # apt install proot
-$ wget https://github.com/cristianrz/dockie/releases/download/v0.6.1/dockie-v0.6.1.tgz
-$ tar xzvf dockie-v0.6.1.tgz
-$ cd dockie-v0.6.1
+$ curl -L https://github.com/cristianrz/dockie/archive/v0.6.2.zip >dockie.zip
+$ unzip dockie.zip
+$ cd dockie-*
 # ./INSTALL
 ```
 For Termux:
 
 ```
 $ pkg install proot
-$ busybox wget https://github.com/cristianrz/dockie/releases/download/v0.6.1/dockie-v0.6.1.tgz
-$ tar xzvf dockie-v0.6.1.tgz
-$ cd dockie-v0.6.1
+$ curl -L https://github.com/cristianrz/dockie/archive/v0.6.2.zip >dockie.zip
+$ unzip dockie.zip
+$ cd dockie-*
 $ ./INSTALL
 ```
 
