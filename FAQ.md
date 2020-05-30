@@ -9,6 +9,10 @@ Two things:
 * chroot without privileges
 * emulation of other architectures from the one you have
 
+## How is this different from schroot?
+
+With schroot you need root to setup the chroots first. If you have any comments/ideas/suggestions, [please let me know](https://github.com/cristianrz/dockie/issues).
+
 ## How is this different from fakeroot/fakechroot?
 
 Project [seems to be dead](https://github.com/dex4er/fakechroot/issues/71).
