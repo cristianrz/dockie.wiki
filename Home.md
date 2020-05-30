@@ -38,9 +38,9 @@ $ pkg install proot
 * If you are using Arch:
 
 ```
-git clone https://aur.archlinux.org/proot.git
-cd proot
-makepkg -si
+$ git clone https://aur.archlinux.org/proot.git
+$ cd proot
+$ makepkg -si
 ```
 ### Install dockie
 
