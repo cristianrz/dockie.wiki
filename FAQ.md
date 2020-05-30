@@ -21,6 +21,10 @@ Project [seems to be dead](https://github.com/dex4er/fakechroot/issues/71).
 
 The functionality of Dockie is a subset of Docker's. You have less commands and you don't have the level of isolation that Docker does. But hey, it's all packed in a 170-line shell script it does not need any dependecy besides PRoot and it uses less resources.
 
+## How is this different from [udocker](https://github.com/indigo-dc/udocker)?
+
+It's less bloated and it does not depend on Python. Apart from that, pretty much the same.
+
 ## Chroot is not as safe as Docker, you can easily get out of a chroot
 
 Docker is not safe to start with (at least not as safe as a VM). I leave as an exercise to the reader to google why. Having that in mind, you are right, chroot and therefore PRoot are not secure, and they were never meant to be. If you are looking for security Dockie might not be for you.
