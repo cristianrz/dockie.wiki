@@ -2,7 +2,7 @@
 
 ## Quick installation
 
-* Get PRoot installed: https://proot-me.github.io/#downloads
+* Get PRoot installed, either by downloading the binary directly or from your package manager: https://proot-me.github.io/#downloads
 * Get the latest Dockie release from the
 [releases pages](https://github.com/cristianrz/dockie/releases).
 * Unzip the contents
