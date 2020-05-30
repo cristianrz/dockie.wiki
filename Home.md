@@ -32,7 +32,7 @@ $ cd dockie-v0.6.1
 For Termux:
 
 ```
-$ apt install proot
+$ pkg install proot
 $ wget https://github.com/cristianrz/dockie/releases/download/v0.6.1/dockie-v0.6.1.tgz
 $ tar xzvf dockie-v0.6.1.tgz
 $ cd dockie-v0.6.1
