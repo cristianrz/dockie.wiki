@@ -91,4 +91,4 @@ They work for the ones I've tried (Firefox, Thunderbird, GIMP) with the `--gui` 
 
 ## Who made that [adorable whale](https://github.com/cristianrz/dockie/blob/master/README.md)?
 
-[Cristina Quero](https://www.instagram.com/cristina_quero/)
+All credit goes to [Cristina Quero](https://www.instagram.com/cristina_quero/)
