@@ -23,7 +23,7 @@ The functionality of Dockie is a subset of Docker's. You have less commands and 
 
 ## How is this different from [udocker](https://github.com/indigo-dc/udocker)?
 
-It's less bloated and it does not depend on Python. Apart from that, pretty much the same.
+It's less bloated and it does not depend on Python.
 
 ## Chroot is not as safe as Docker, you can easily get out of a chroot
 
