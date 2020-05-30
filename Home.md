@@ -1,6 +1,7 @@
 * [Introduction](https://github.com/cristianrz/dockie/wiki#introduction)
 * [Installation](https://github.com/cristianrz/dockie/wiki#installation)
 * [Usage](https://github.com/cristianrz/dockie/wiki#usage)
+* [FAQ](https://github.com/cristianrz/dockie/wiki/FAQ)
 
 # Introduction
 
