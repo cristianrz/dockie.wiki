@@ -43,7 +43,7 @@ makepkg -si
 ### Install dockie
 
 ```
-$ curl -L https://github.com/cristianrz/dockie/archive/v0.6.2.zip >dockie.zip
+$ curl -L https://github.com/cristianrz/dockie/archive/master.zip >dockie.zip
 $ unzip dockie.zip
 $ cd dockie-*
 $ ./INSTALL
