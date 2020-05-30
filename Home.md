@@ -5,7 +5,7 @@
 * Get PRoot installed, either by downloading the binary directly or from your package manager: https://proot-me.github.io/#downloads
 * Get the latest Dockie release from the
 [releases pages](https://github.com/cristianrz/dockie/releases).
-* Unzip the contents
+* Unzip the file
 * Place dockie and the contents of the contrib directory
 	* in an already existing directory in your path (`echo $PATH`) or
 	* wherever you want and add that directory to your PATH (e.g.
