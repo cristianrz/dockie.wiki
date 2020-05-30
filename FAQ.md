@@ -83,4 +83,4 @@ Because I wanted to keep the codebase as small as possible. If you have any comm
 
 ## Why does the website...?
 
-The answer to your questions is probably "because the website has no JavaScript". If not, [let me know](https://github.com/cristianrz/dockie.org/issues).
+The answer to your questions is probably "because I want to keep the website small and it has no JavaScript". If not, [let me know](https://github.com/cristianrz/dockie.org/issues).
