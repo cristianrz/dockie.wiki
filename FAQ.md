@@ -77,7 +77,7 @@ You should probably check [with the PRoot guys](https://github.com/proot-me/proo
 
 [Let me know!](https://github.com/cristianrz/dockie/issues)
 
-## Why shell scripts and not <insert your favorite programming language here>?
+## Why shell scripts and not \<insert your favorite programming language here\>?
 
 Because I wanted to keep the codebase as small as possible. If you have any comments/ideas/suggestions, [please let me know](https://github.com/cristianrz/dockie/issues).
 
