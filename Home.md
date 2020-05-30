@@ -6,10 +6,17 @@
 * Get the latest Dockie release from the
 [releases pages](https://github.com/cristianrz/dockie/releases).
 * Unzip the file
-* Place dockie and the contents of the contrib directory
-	* in an already existing directory in your path (`echo $PATH`) or
-	* wherever you want and add that directory to your PATH (e.g.
-`export PATH="$HOME/bin:PATH"`).
+* Run `./INSTALL`
+
+For Ubuntu/Debian, this would be:
+
+```
+# apt install proot
+$ wget https://github.com/cristianrz/dockie/releases/download/v0.6.1/dockie-v0.6.1.tgz
+$ tar xzvf dockie-v0.6.1.tgz
+$ cd dockie-v0.6.1
+# ./INSTALL
+```
 
 ## AppImage (only for x86_64)
 
