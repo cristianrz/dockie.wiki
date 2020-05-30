@@ -4,6 +4,11 @@
 
 # Installation
 
+There are two installation methods:
+
+* AppImage: the recommended installation method if you have a 64 bit processor (which you are most likely).
+* From source: if you are using Android, a 32-bit processor or any other obscure device.
+
 ## AppImage (only x86_64)
 
 ```
@@ -12,10 +17,32 @@ make
 chmod a+x dockie-x86_64.AppImage
 ```
 
-## For Android with Termux:
+## All architectures
+
+### Install PRoot
+
+* If you are using Android/Termux:
 
 ```
 $ pkg install proot
+```
+
+* If you are using Ubuntu/Debian:
+
+```
+# apt install proot
+```
+
+* If you are using Arch:
+
+```
+git clone https://aur.archlinux.org/proot.git
+cd proot
+makepkg -si
+```
+### Install dockie
+
+```
 $ curl -L https://github.com/cristianrz/dockie/archive/v0.6.2.zip >dockie.zip
 $ unzip dockie.zip
 $ cd dockie-*
