@@ -13,6 +13,7 @@ There are two installation methods:
 
 ```
 git clone https://github.com/cristianrz/dockie-appimage.git
+cd dockie-appimage
 make
 chmod a+x dockie-x86_64.AppImage
 ```
