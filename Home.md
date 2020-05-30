@@ -21,6 +21,8 @@ chmod a+x dockie-x86_64.AppImage
 
 ### Install PRoot
 
+Dockie uses PRoot to execute commands inside the guests, to install it:
+
 * If you are using Android/Termux:
 
 ```
