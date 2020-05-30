@@ -1,3 +1,4 @@
+* [Introduction](https://github.com/cristianrz/dockie/wiki#introduction)
 * [Installation](https://github.com/cristianrz/dockie/wiki#installation)
 * [Usage](https://github.com/cristianrz/dockie/wiki#usage)
 * [Advanced usage](https://github.com/cristianrz/dockie/wiki#advanced-usage)
@@ -9,6 +10,14 @@ Dockie is root file system manager with an interface similar to Docker's. It use
 ```
 dockie run archlinux:current /bin/bash -l
 ```
+
+The main use cases for Dockie are:
+
+* build packages from source without polluting your environment
+* use packages not available for your distro
+* checkout other distros the command line point of view
+* test things on a clean environment
+* try software for a different architecture without using a VM
 
 # Installation
 
