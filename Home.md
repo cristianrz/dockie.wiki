@@ -91,7 +91,9 @@ $ dockie run --name my_alpine alpine:3.11 /bin/sh -l
 (bdf6d5c8bd01) localhost:~#
 ```
 
-now we are inside alpine, lets print something and leave:
+From the previous command, the target image has two parts, `alpine` and `3.11`. The first is the name of the distro. For LXC images, you can find a list of the distros on their [image server](https://images.linuxcontainers.org/images/). `3.11` is the tag of the image, if you [click on the respective image](https://uk.images.linuxcontainers.org/images/alpine/), you can find the different tags.
+
+Now we are inside alpine, lets print something and leave:
 
 ```
 (bdf6d5c8bd01) localhost:~# date
