@@ -80,3 +80,7 @@ You should probably check [with the PRoot guys](https://github.com/proot-me/proo
 ## Why shell scripts?
 
 Because I wanted to keep the codebase as small as possible. If you have any comments/ideas/suggestions, [please let me know](https://github.com/cristianrz/dockie/issues).
+
+## Why does the website...?
+
+The answer to your questions is probably "because the website has no JavaScript". If not, [let me know](https://github.com/cristianrz/dockie.org/issues).
