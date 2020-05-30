@@ -12,15 +12,7 @@ make
 chmod a+x dockie-x86_64.AppImage
 ```
 
-## All architectures
-
-* Get PRoot installed, either by downloading the binary directly or from your package manager: https://proot-me.github.io/#downloads
-* Get the latest Dockie release from the
-[releases pages](https://github.com/cristianrz/dockie/releases).
-* Unzip the file
-* Run `./INSTALL`
-
-For Android with Termux:
+## For Android with Termux:
 
 ```
 $ pkg install proot
