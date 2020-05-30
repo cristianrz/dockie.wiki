@@ -140,4 +140,4 @@ $ dockie COMMAND
 More detailed instructions in the Dockie manual:
 
 * [online](https://github.com/cristianrz/dockie/blob/master/dockie.1.md)
-* `man dockie` if (1) Dockie has been installed from source or (2) the `dockie.1.gz` file is inside a directory contained in the MANPATH (you can check this with `manpath`).
+* `man dockie` if either Dockie has been installed from source or the `dockie.1.gz` file is inside a directory contained in the MANPATH (you can check this with `manpath`).
