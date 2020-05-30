@@ -11,6 +11,14 @@
 	* wherever you want and add that directory to your PATH (e.g.
 `export PATH="$HOME/bin:PATH"`).
 
+## AppImage (only for x86_64)
+
+```
+git clone https://github.com/cristianrz/dockie-appimage.git
+make
+chmod a+x dockie-x86_64.AppImage
+```
+
 ## From source
 
 ```
