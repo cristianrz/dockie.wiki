@@ -82,6 +82,8 @@ $ ./INSTALL
 
 # Usage
 
+## Main commands
+
 Get a remote root filesystem containing Alpine Linux
 set it up and chroot into it with a single command:
 
@@ -149,7 +151,9 @@ $ dockie image rm alpine:3.11
 $ dockie image rm voidlinux:current
 ```
 
-Also, all the most used Docker subcommands are available:
+## Other commands
+
+Also, other commonly Docker subcommands are available:
 
 | **Command** | **Description**                        |
 | ---         | ---                                    |
@@ -168,11 +172,9 @@ For more information on a command:
 $ dockie COMMAND
 ```
 
-# Advanced usage
-
-More detailed instructions in the Dockie manual:
+And for more detailed instructions in the Dockie manual:
 
 * [online](https://github.com/cristianrz/dockie/blob/master/dockie.1.md)
 * `man dockie` if either Dockie has been installed from source or the `dockie.1.gz` file is inside a directory contained in the MANPATH (you can check this with `manpath`).
 
-Or you can have a look at the [FAQ section](https://github.com/cristianrz/dockie/wiki/FAQ) for other questions.
+For other questions you can have a look at the [FAQ section](https://github.com/cristianrz/dockie/wiki/FAQ) for other questions.
