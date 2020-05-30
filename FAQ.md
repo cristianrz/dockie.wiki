@@ -87,4 +87,4 @@ The answer to your questions is probably "because I want to keep the website sma
 
 ## Do programs with a GUI work with Dockie?
 
-They work for the ones I've tried (Firefox, Thunderbird, GIMP) with the `--gui` flag but some others may not work. This is usually because the program needs a directory from the guest mounted, you can either have a read at [PRoot documentation](https://proot-me.github.io/#support) and use PRoot directly or [give me a shout](https://github.com/cristianrz/dockie/issues) and I'll check what are we missing for your program to work.
+They work for the ones I've tried (Firefox, Thunderbird, GIMP) with the `--gui` flag but some others may not work. This is usually because the program needs a directory from the host mounted. You can either have a read at [PRoot documentation](https://proot-me.github.io/#support) and use PRoot directly or [give me a shout](https://github.com/cristianrz/dockie/issues) and I'll check what are we missing for your program to work.
