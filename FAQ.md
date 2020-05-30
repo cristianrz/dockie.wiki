@@ -32,3 +32,26 @@ They are in `$HOME/.dockie`.
 ## Can I change the location of my guests/images?
 
 [Yes, you can.](https://github.com/cristianrz/dockie/blob/master/dockie.1.md#environment)
+
+## How do I copy files to a guest?
+
+You can either copy your files to `$HOME/.dockie/guests/<ID>/rootfs` or
+
+```
+cat file.txt | dockie exec <ID> /bin/sh -c 'cat > file.txt'
+```
+
+## Can I use a local rootfs?
+
+You can create a rootfs that dockie can use with:
+
+```
+NAME="my_local_image"
+FILE="my_local_image.tar"
+
+DIR="$HOME/.dockie/$NAME"
+mkdir -p "$DIR"
+cp "$FILE" "$DIR"
+printf '%-20s%-22s%s\n' "$NAME" "$(date '+%Y-%m-%d %H:%M:%S')" \
+    "$(du -h "$DIR/rootfs.tar" | awk '{print $1"B"}')" > "$DIR/info"
+```
