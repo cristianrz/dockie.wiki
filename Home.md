@@ -2,6 +2,14 @@
 * [Usage](https://github.com/cristianrz/dockie/wiki#usage)
 * [Advanced usage](https://github.com/cristianrz/dockie/wiki#advanced-usage)
 
+# Introduction
+
+Dockie is root file system manager with an interface similar to Docker's. It uses PRoot in the background. It does not require any root privileges and allows you to create, manage and destroy environments easily. You can get an Arch Linux environment and enter it with just:
+
+```
+dockie run archlinux:current /bin/bash -l
+```
+
 # Installation
 
 There are two installation methods:
