@@ -18,6 +18,17 @@ $ cd dockie-v0.6.1
 # ./INSTALL
 ```
 
+For Termux:
+
+
+```
+$ apt install proot
+$ wget https://github.com/cristianrz/dockie/releases/download/v0.6.1/dockie-v0.6.1.tgz
+$ tar xzvf dockie-v0.6.1.tgz
+$ cd dockie-v0.6.1
+$ ./INSTALL
+```
+
 ## AppImage (only for x86_64)
 
 ```
