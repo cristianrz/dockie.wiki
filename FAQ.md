@@ -9,6 +9,10 @@ Two things:
 * chroot without privileges
 * emulation of other architectures from the one you have
 
+## How is this different from fakeroot/fakechroot?
+
+Project [seems to be dead](https://github.com/dex4er/fakechroot/issues/71).
+
 ## How is this different from Docker/LXC?
 
 The functionality of Dockie is a subset of Docker's. You have less commands and you don't have the level of isolation that Docker does. But hey, it's all packed in a 170-line shell script it does not need any dependecy besides PRoot and it uses less resources.
