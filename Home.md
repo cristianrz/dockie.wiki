@@ -1,6 +1,14 @@
 # Installation
 
-## Quick installation
+## AppImage (only x86_64)
+
+```
+git clone https://github.com/cristianrz/dockie-appimage.git
+make
+chmod a+x dockie-x86_64.AppImage
+```
+
+## All architectures
 
 * Get PRoot installed, either by downloading the binary directly or from your package manager: https://proot-me.github.io/#downloads
 * Get the latest Dockie release from the
@@ -17,9 +25,7 @@ $ tar xzvf dockie-v0.6.1.tgz
 $ cd dockie-v0.6.1
 # ./INSTALL
 ```
-
 For Termux:
-
 
 ```
 $ apt install proot
@@ -27,22 +33,6 @@ $ wget https://github.com/cristianrz/dockie/releases/download/v0.6.1/dockie-v0.6
 $ tar xzvf dockie-v0.6.1.tgz
 $ cd dockie-v0.6.1
 $ ./INSTALL
-```
-
-## AppImage (only for x86_64)
-
-```
-git clone https://github.com/cristianrz/dockie-appimage.git
-make
-chmod a+x dockie-x86_64.AppImage
-```
-
-## From source
-
-```
-$ git clone https://github.com/cristianrz/dockie.git
-$ cd dockie
-$ ./configure && make && make install
 ```
 
 # Usage
