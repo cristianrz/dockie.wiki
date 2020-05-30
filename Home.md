@@ -15,7 +15,7 @@ The main use cases for Dockie are:
 
 * build packages from source without polluting your environment
 * use packages not available for your distro
-* checkout other distros the command line point of view
+* checkout other distros from the command line point of view
 * test things on a clean environment
 * try software for a different architecture without using a VM
 
