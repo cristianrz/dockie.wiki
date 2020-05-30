@@ -6,8 +6,8 @@ Because PRoot is licensed with GPL2 and I am not sure whether I can bundle it in
 
 Two things:
 
-* chroot without privileges
-* emulation of other architectures from the one you have
+* chroot needs root, Dockie doesn't
+* PRoot (and therefore Dockie) offers emulation of other architectures different from the one you have
 
 ## How is this different from schroot?
 
