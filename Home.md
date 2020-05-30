@@ -29,19 +29,23 @@ Dockie uses PRoot to execute commands inside the guests, to install it:
 $ pkg install proot
 ```
 
-* If you are using Ubuntu/Debian:
+* If you are using Ubuntu/Debian based:
 
 ```
 # apt install proot
 ```
 
-* If you are using Arch:
+* If you are using Arch based:
 
 ```
 $ git clone https://aur.archlinux.org/proot.git
 $ cd proot
 $ makepkg -si
 ```
+
+* Other distros: get the latest proot pre-compiled binary from [their website](https://proot-me.github.io/#downloads) and `cp proot /usr/local/bin`.
+
+
 ### Install dockie
 
 ```
@@ -57,7 +61,7 @@ Get a remote root filesystem containing Alpine Linux
 set it up and chroot into it with a single command:
 
 ```
-$ dockie run --name my_alpine alpine:3.11 /bin/sh
+$ dockie run --name my_alpine alpine:3.11 /bin/sh -l
 [...]
 (bdf6d5c8bd01) localhost:~#
 ```
