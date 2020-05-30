@@ -1,0 +1,34 @@
+## Why are you not providing the AppImage directly?
+
+Because PRoot is licensed with GPL2 and I am not sure whether I can bundle it in my AppImage without relicensing Dockie with GPL2. If you have any comments/ideas/suggestions, [please let me know](https://github.com/cristianrz/dockie/issues).
+
+## How is this different from chroot?
+
+Two things:
+
+* chroot without privileges
+* emulation of other architectures from the one you have
+
+## How is this different from Docker/LXC?
+
+The functionality of Dockie is a subset of Docker's. You have less commands and you don't have the level of isolation that Docker does. But hey, it's all packed in a 170-line shell script it does not need any dependecy besides PRoot and it uses less resources.
+
+## Chroot is not as safe as Docker, you can easily get out of a chroot
+
+Docker is not safe to start with (at least not as safe as a VM). I leave as an exercise to the reader to google why. Having that in mind, you are right, chroot and therefore PRoot are not secure, and they were never meant to be. If you are looking for security Dockie might not be for you.
+
+## Why do I need to make the executable again if I want to use a different remote repository?
+
+Because I wanted to keep the executable as small as possible. If you have any comments/ideas/suggestions, [please let me know](https://github.com/cristianrz/dockie/issues).
+
+## Can I use this on Android/Termux?
+
+[Yes, you can.](https://github.com/cristianrz/dockie/wiki#install-proot)
+
+## Where are the guests/images stored?
+
+They are in `$HOME/.dockie`.
+
+## Can I change the location of my guests/images?
+
+[Yes, you can.](https://github.com/cristianrz/dockie/blob/master/dockie.1.md#environment)
