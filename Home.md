@@ -20,16 +20,7 @@ chmod a+x dockie-x86_64.AppImage
 * Unzip the file
 * Run `./INSTALL`
 
-For Ubuntu/Debian, this would be:
-
-```
-# apt install proot
-$ curl -L https://github.com/cristianrz/dockie/archive/v0.6.2.zip >dockie.zip
-$ unzip dockie.zip
-$ cd dockie-*
-# ./INSTALL
-```
-For Termux:
+For Android with Termux:
 
 ```
 $ pkg install proot
