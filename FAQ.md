@@ -64,7 +64,7 @@ FILE="my_local_image.tar"
 
 DIR="$HOME/.dockie/$NAME"
 mkdir -p "$DIR"
-cp "$FILE" "$DIR"
+cp "$FILE" "$DIR/rootfs.tar"
 printf '%-20s%-22s%s\n' "$NAME" "$(date '+%Y-%m-%d %H:%M:%S')" \
     "$(du -h "$DIR/rootfs.tar" | awk '{print $1"B"}')" > "$DIR/info"
 ```
