@@ -84,3 +84,7 @@ Because I wanted to keep the codebase as small as possible. If you have any comm
 ## Why does the website...?
 
 The answer to your questions is probably "because I want to keep the website small and it has no JavaScript". If not, [let me know](https://github.com/cristianrz/dockie.org/issues).
+
+## Do programs with a GUI work with Dockie?
+
+They work for the ones I've tried (Firefox, Thunderbird, GIMP) with the `--gui` flag but some of them may not work. This is usually because the program needs a directory from the guest mounted, you can either have a read at [PRoot documentation](https://proot-me.github.io/#support) and use PRoot directly or [give me a shout](https://github.com/cristianrz/dockie/issues) and I'll check what are we missing for your program to work.
