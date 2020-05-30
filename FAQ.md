@@ -58,6 +58,7 @@ cat file.txt | dockie exec <ID> /bin/sh -c 'cat > file.txt'
 You can create a rootfs that dockie can use with:
 
 ```
+# Set these two and let the rest of the lines do the work
 NAME="my_local_image"
 FILE="my_local_image.tar"
 
