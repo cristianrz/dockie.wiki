@@ -24,7 +24,7 @@ For Ubuntu/Debian, this would be:
 
 ```
 # apt install proot
-$ wget https://github.com/cristianrz/dockie/releases/download/v0.6.1/dockie-v0.6.1.tgz
+$ busybox wget https://github.com/cristianrz/dockie/releases/download/v0.6.1/dockie-v0.6.1.tgz
 $ tar xzvf dockie-v0.6.1.tgz
 $ cd dockie-v0.6.1
 # ./INSTALL
