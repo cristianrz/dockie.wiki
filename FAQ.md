@@ -55,3 +55,7 @@ cp "$FILE" "$DIR"
 printf '%-20s%-22s%s\n' "$NAME" "$(date '+%Y-%m-%d %H:%M:%S')" \
     "$(du -h "$DIR/rootfs.tar" | awk '{print $1"B"}')" > "$DIR/info"
 ```
+
+## I can't install PRoot/PRoot doesn't work
+
+You should probably check [with the PRoot guys](https://github.com/proot-me/proot/issues). If that doesn't work for you, you can try the experimental [unshare branch](https://github.com/cristianrz/dockie/tree/unshare).
