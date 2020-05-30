@@ -17,6 +17,13 @@ cd dockie-appimage
 make
 chmod a+x dockie-x86_64.AppImage
 ```
+Now you can use Dockie with:
+
+```
+./dockie-x86_64.AppImage
+```
+
+feel free to rename it and/or move it wherever you want.
 
 ## All architectures
 
