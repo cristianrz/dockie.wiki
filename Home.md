@@ -1,3 +1,7 @@
+* [Installation](https://github.com/cristianrz/dockie/wiki#installation)
+* [Usage](https://github.com/cristianrz/dockie/wiki#usage)
+* [Advanced usage](https://github.com/cristianrz/dockie/wiki#advanced-usage)
+
 # Installation
 
 ## AppImage (only x86_64)
