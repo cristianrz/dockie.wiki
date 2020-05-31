@@ -24,7 +24,7 @@ The main use cases for Dockie are:
 There are two installation methods:
 
 * [AppImage](https://github.com/cristianrz/dockie/wiki#appimage-only-x86_64): the recommended installation method if you have a 64 bit processor (which you are most likely). It embeds PRoot inside the image. If you just want the Dockie script or you already have PRoot, it's probably better if you use the method below.
-* [From source](https://github.com/cristianrz/dockie/wiki#all-architectures): if you are using Android, a 32-bit processor or any other obscure device.
+* [From source](https://github.com/cristianrz/dockie/wiki#all-architectures): if you are using Android, a 32-bit processor or any other obscure device, or you don't want to embed PRoot inside Dockie.
 
 ## AppImage (only x86_64)
 
