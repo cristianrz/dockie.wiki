@@ -5,7 +5,7 @@
 
 # Introduction
 
-Dockie is root file system manager with an interface similar to Docker's. It uses PRoot in the background. It does not require any root privileges and allows you to create, manage and destroy environments easily. You can get an Arch Linux environment and enter it with just:
+Dockie is root file system manager with an interface similar to Docker's. It uses PRoot in the background. It does not require any root privileges and allows you to create, manage and destroy environments easily. Dockie allows downloading images either from the LXC Image Server or from the Docker Hub. You can get an Arch Linux environment and enter it with just:
 
 ```
 dockie run archlinux:current /bin/bash -l
