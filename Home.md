@@ -34,6 +34,8 @@ cd dockie-appimage
 make
 chmod a+x dockie-x86_64.AppImage
 ```
+During the `make` step, you can decide whether you will use the LXC image server or the Docker Hub.
+
 Now you can use Dockie with:
 
 ```
@@ -79,6 +81,8 @@ $ unzip dockie.zip
 $ cd dockie-*
 $ ./INSTALL
 ```
+
+During the `INSTALL` step, you can decide whether you will use the LXC image server or the Docker Hub.
 
 # Usage
 
