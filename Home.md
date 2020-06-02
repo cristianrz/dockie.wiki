@@ -175,6 +175,11 @@ Let's first create an Alpine guest and install Firefox and some fonts:
 $ dockie run alpine:3.11
 2ac812ebb828
 $ dockie exec 2ac812ebb828 /sbin/apk add firefox-esr ttf-ubuntu-font-family
+```
+
+Now run Firefox:
+
+```
 $ dockie exec -g 2ac812ebb828 /usr/bin/firefox
 ```
 
