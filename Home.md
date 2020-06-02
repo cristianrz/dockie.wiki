@@ -165,6 +165,19 @@ $ dockie image rm alpine:3.11
 $ dockie image rm voidlinux:current
 ```
 
+## GUI apps
+
+Some distros, like Alpine, allow running GUI software under Dockie.
+
+Let's first create an Alpine guest and install Firefox and some fonts:
+
+```
+$ dockie run alpine:3.11
+2ac812ebb828
+$ dockie exec -g 2ac812ebb828 /sbin/apk add firefox-esr font-noto
+$ dockie exec -g 2ac812ebb828 /usr/bin/firefox
+```
+
 ## Other commands
 
 Also, other commonly Docker subcommands are available:
