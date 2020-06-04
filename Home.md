@@ -8,7 +8,7 @@
 Dockie is root file system manager with an interface similar to Docker's. It uses PRoot in the background. It does not require any root privileges and allows you to create, manage and destroy environments easily. Dockie allows downloading images either from the LXC Image Server or from the Docker Hub. You can get an Arch Linux environment and enter it with just:
 
 ```
-dockie run archlinux:current /bin/bash -l
+$ dockie run archlinux:current /bin/bash -l
 ```
 
 The main use cases for Dockie are:
@@ -31,9 +31,9 @@ There are two installation methods:
 ### Executable
 
 ```
-git clone https://github.com/cristianrz/dockie-appimage.git
-cd dockie-appimage
-sh build
+$ git clone https://github.com/cristianrz/dockie-appimage.git
+$ cd dockie-appimage
+$ sh build
 ```
 
 During the `build` step, you can decide whether you will use the LXC image server or the Docker Hub.
@@ -41,7 +41,7 @@ During the `build` step, you can decide whether you will use the LXC image serve
 Now you can use Dockie with:
 
 ```
-./dockie-x86_64.AppImage
+$ ./dockie-x86_64.AppImage
 ```
 
 feel free to rename it and/or move it wherever you want.
