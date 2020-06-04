@@ -30,12 +30,22 @@ There are two installation methods:
 
 ### Executable
 
+Clone the dockie-appimage repo:
+
 ```
 git clone https://github.com/cristianrz/dockie-appimage.git
 cd dockie-appimage
+```
+
+Get the [latest version of appimagetool](https://github.com/AppImage/AppImageKit/releases).
+
+Build the AppImage:
+
+```
 make
 chmod a+x dockie-x86_64.AppImage
 ```
+
 During the `make` step, you can decide whether you will use the LXC image server or the Docker Hub.
 
 Now you can use Dockie with:
