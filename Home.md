@@ -28,32 +28,15 @@ There are two installation methods:
 
 ## AppImage (only x86_64)
 
-For this you are going to need:
-
-* git
-* make
-
 ### Executable
-
-Clone the dockie-appimage repo:
 
 ```
 git clone https://github.com/cristianrz/dockie-appimage.git
 cd dockie-appimage
+sh build
 ```
 
-Get the latest version of appimagetool from the [releases page on Github](https://github.com/AppImage/AppImageKit/releases) and put it on the dockie-appimage directory.
-
-Get the latest version of PRoot from the [pipelines page on Gitlab](https://github.com/AppImage/AppImageKit/releases) and put it on the dockie-appimage directory.
-
-Build the AppImage:
-
-```
-make
-chmod a+x dockie-x86_64.AppImage
-```
-
-During the `make` step, you can decide whether you will use the LXC image server or the Docker Hub.
+During the `build` step, you can decide whether you will use the LXC image server or the Docker Hub.
 
 Now you can use Dockie with:
 
