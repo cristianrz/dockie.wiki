@@ -103,7 +103,6 @@ set it up and chroot into it with a single command:
 
 ```
 $ dockie run --name my_alpine alpine:3.11 /bin/sh -l
-[...]
 (bdf6d5c8bd01) localhost:~#
 ```
 
