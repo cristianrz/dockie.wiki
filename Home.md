@@ -52,7 +52,7 @@ If you want to have the man page available, you can do it with
 
 ```
 # curl https://raw.githubusercontent.com/cristianrz/dockie/master/dockie.1 \
->/usr/local/share/man/man1/dockie.1
+    >/usr/local/share/man/man1/dockie.1
 ```
 
 ## All architectures
