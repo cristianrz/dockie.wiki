@@ -37,7 +37,7 @@ git clone https://github.com/cristianrz/dockie-appimage.git
 cd dockie-appimage
 ```
 
-Get the [latest version of appimagetool](https://github.com/AppImage/AppImageKit/releases).
+Get the latest version of appimagetool from the [releases page](https://github.com/AppImage/AppImageKit/releases).
 
 Build the AppImage:
 
