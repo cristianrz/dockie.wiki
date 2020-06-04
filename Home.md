@@ -80,15 +80,14 @@ $ cd proot
 $ makepkg -si
 ```
 
-* Other distros: get the latest proot pre-compiled binary from [their website](https://proot-me.github.io/#downloads) and `cp proot /usr/local/bin`.
+* Other distros: get the latest proot pre-compiled binary from [their website](https://proot-me.github.io/#downloads) and copy it somewhere in your PATH (e.g. `/usr/local/bin`).
 
 
 ### Install dockie
 
 ```
-$ curl -L https://github.com/cristianrz/dockie/archive/master.zip >dockie.zip
-$ unzip dockie.zip
-$ cd dockie-*
+$ git clone https://github.com/cristianrz/dockie.git
+$ cd dockie
 $ ./INSTALL
 ```
 
