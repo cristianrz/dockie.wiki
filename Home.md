@@ -28,6 +28,11 @@ There are two installation methods:
 
 ## AppImage (only x86_64)
 
+For this you are going to need:
+
+* git
+* make
+
 ### Executable
 
 Clone the dockie-appimage repo:
