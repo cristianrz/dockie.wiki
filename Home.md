@@ -51,7 +51,8 @@ feel free to rename it and/or move it wherever you want.
 If you want to have the man page available, you can do it with
 
 ```
-# curl https://raw.githubusercontent.com/cristianrz/dockie/master/dockie.1 >/usr/local/share/man/man1/dockie.1
+# curl https://raw.githubusercontent.com/cristianrz/dockie/master/dockie.1 \
+>/usr/local/share/man/man1/dockie.1
 ```
 
 ## All architectures
