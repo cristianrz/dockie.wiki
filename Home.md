@@ -42,7 +42,9 @@ git clone https://github.com/cristianrz/dockie-appimage.git
 cd dockie-appimage
 ```
 
-Get the latest version of appimagetool from the [releases page](https://github.com/AppImage/AppImageKit/releases).
+Get the latest version of appimagetool from the [releases page on Github](https://github.com/AppImage/AppImageKit/releases) and put it on the dockie-appimage directory.
+
+Get the latest version of PRoot from the [pipelines page on Gitlab](https://github.com/AppImage/AppImageKit/releases) and put it on the dockie-appimage directory.
 
 Build the AppImage:
 
