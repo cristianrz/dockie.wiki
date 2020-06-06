@@ -33,3 +33,9 @@ Create an alpine VM with:
 ```
 # ifconfig | awk '/192/ {print $2}'
 ```
+
+* Add a `dockie` user:
+
+```
+# adduser dockie
+```
