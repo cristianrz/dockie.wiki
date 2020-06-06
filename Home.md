@@ -38,12 +38,6 @@ $ sh build
 
 During the `build` step, you can decide whether you will use the LXC image server or the Docker Hub.
 
-Now you can use Dockie with:
-
-```
-$ ./dockie-x86_64.AppImage
-```
-
 Now you can 
 
 ```
