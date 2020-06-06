@@ -46,9 +46,28 @@ Inside the VM:
 
 From the host:
 
+* Clone the dockie-ssh repository
+
 ```
 $ git clone https://github.com/cristianrz/dockie-ssh.git
 $ cd dockie-ssh
-$ sudo cp dockie-ssh /usr/local/bin
-$ sudo cp dockie-ssh-setup /usr/local/bin
+```
+
+* Setup SSH access
+
+```
+$ sh dockie-ssh-setup
+```
+
+* Install dockie-ssh
+
+```
+# cp dockie-ssh /usr/local/bin
+```
+
+If it worked you should see the following:
+
+```
+$ dockie-ssh ps
+ROOTFS ID     IMAGE               CREATED              NAME
 ```
