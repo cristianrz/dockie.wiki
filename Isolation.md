@@ -73,3 +73,5 @@ If it worked you should see the following:
 $ dockie-ssh ps
 ROOTFS ID     IMAGE               CREATED              NAME
 ```
+
+Now you can run all the commands from the host with `dockie-ssh` instead of `dockie` and all your guests will live inside your VM being isolated from the host (as much as modern virtualisation can isolate).
