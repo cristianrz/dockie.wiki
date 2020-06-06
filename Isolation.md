@@ -25,7 +25,9 @@ Create an alpine VM with:
 * [Follow the prompts](https://wiki.alpinelinux.org/wiki/Install_to_disk).
 * `reboot`
 
-## Setup SSH access
+## Setup the VM
+
+Inside the VM:
 
 * Login with the password you set earlier
 * Get your local IP address with
@@ -38,4 +40,15 @@ Create an alpine VM with:
 
 ```
 # adduser dockie
+```
+
+* Install Dockie as per the [Installation section](https://github.com/cristianrz/dockie/wiki#all-architectures) in this wiki.
+
+From the host:
+
+```
+$ git clone https://github.com/cristianrz/dockie-ssh.git
+$ cd dockie-ssh
+$ sudo cp dockie-ssh /usr/local/bin
+$ sudo cp dockie-ssh-setup /usr/local/bin
 ```
