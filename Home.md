@@ -44,7 +44,23 @@ Now you can use Dockie with:
 $ ./dockie-x86_64.AppImage
 ```
 
-feel free to rename it and/or move it wherever you want.
+Now you can 
+
+```
+$ cp ./dockie-x86_64.AppImage "/usr/local/bin/dockie"
+```
+
+or, if you don't have root privileges
+
+```
+$ cp ./dockie-x86_64.AppImage ""$HOME/.local/bin/dockie"
+```
+
+or use it directly with
+
+```
+$ ./dockie-x86_64.AppImage
+```
 
 ### Man page
 
