@@ -44,6 +44,8 @@ Inside the VM:
 
 * Install Dockie as per the [Installation section](https://github.com/cristianrz/dockie/wiki#all-architectures) in this wiki.
 
+## Setup dockie-ssh
+
 From the host:
 
 * Clone the dockie-ssh repository
