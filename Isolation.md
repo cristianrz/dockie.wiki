@@ -24,3 +24,12 @@ Create an alpine VM with:
 * Login as "root"
 * [Follow the prompts](https://wiki.alpinelinux.org/wiki/Install_to_disk).
 * `reboot`
+
+## Setup SSH access
+
+* Login with the password you set earlier
+* Get your local IP address with
+
+```
+# ifconfig | awk '/192/ {print $2}'
+```
