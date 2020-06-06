@@ -41,13 +41,13 @@ During the `build` step, you can decide whether you will use the LXC image serve
 Now you can 
 
 ```
-$ cp ./dockie-x86_64.AppImage "/usr/local/bin/dockie"
+# cp ./dockie-x86_64.AppImage /usr/local/bin/dockie
 ```
 
 or, if you don't have root privileges
 
 ```
-$ cp ./dockie-x86_64.AppImage ""$HOME/.local/bin/dockie"
+$ cp ./dockie-x86_64.AppImage "$HOME/.local/bin/dockie"
 ```
 
 or use it directly with
