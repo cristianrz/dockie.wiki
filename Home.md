@@ -103,10 +103,29 @@ $ makepkg -si
 ```
 $ git clone https://github.com/cristianrz/dockie.git
 $ cd dockie
-$ ./INSTALL
+$ ./configure
+$ make
 ```
 
-During the `INSTALL` step, you can decide whether you will use the LXC image server or the Docker Hub.
+During the `./configure` step, you can decide whether you will use the LXC image server or the Docker Hub.
+
+Now you can 
+
+```
+# cp ./dockie /usr/local/bin/dockie
+```
+
+or, if you don't have root privileges
+
+```
+$ cp ./dockie "$HOME/.local/bin/dockie"
+```
+
+or use it directly with
+
+```
+$ ./dockie
+```
 
 # Usage
 
