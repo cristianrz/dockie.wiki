@@ -2,7 +2,7 @@
 
 Dockie does not provide isolation from the host system and namespaces were not designed with security in mind. The recommended option for true isolation is via virtualisation.
 
-This page explains how to isolate Dockie guests to a certain degree. This is useful where you want to create/destroy environments constantly or try different distros at the same time but you don't want your Dockie guests to see your host at all. If you just want a single distro and you are not going to re-install it at any point, a single VM will probably suffice and you can skip this guide.
+This page explains how to isolate Dockie guests to a certain degree. This is useful where you want to create/destroy environments constantly or try different distros at the same time but you don't want your Dockie guests to see your host at all. If you just want a single distro and you are not going to re-install it at any point, using a VM directly (without Dockie) will probably suffice and you can skip this guide.
 
 ## Create a VM
 
