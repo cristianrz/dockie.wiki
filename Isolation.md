@@ -29,7 +29,7 @@ Inside the VM:
 * Get your local IP address with
 
 ```
-# ifconfig | awk '/192/ {print $2}'
+# ifconfig
 ```
 
 * Add a `dockie` user:
