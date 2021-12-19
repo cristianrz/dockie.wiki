@@ -27,31 +27,31 @@ There are two installation methods:
     * a 64 bit processor (which you are most likely) and
     * glibc (in contrast with, for example, musl).
 
-It embeds PRoot inside the image. If you just want the AppImage does not work for you or you already have PRoot, it's probably better if you use the method below.
+It embeds PRoot inside the image. If the AppImage does not work for you or you already have PRoot, it's probably better if you use the method below.
 * [Standalone Dockie](https://github.com/cristianrz/dockie/wiki#all-architectures): if you are using Android, a 32-bit processor or any other obscure device/OS, or you don't want to embed PRoot inside Dockie.
 
 ## AppImage (only x86_64)
 
-### Executable
+Grab the latest AppImage from [the releases page](https://github.com/cristianrz/dockie/releases).
+
+Open a terminal and from your Downloads directory give the AppImage executable rights:
 
 ```
-$ git clone https://github.com/cristianrz/dockie-appimage.git
-$ cd dockie-appimage
-$ sh build
+$ cd Downloads
+$ chmod a+x ./dockie-x86_64.AppImage
 ```
 
-During the `build` step, you can decide whether you will use the LXC image server or the Docker Hub.
-
-Now you can 
+Then, if you have root privileges:
 
 ```
-# cp ./dockie-x86_64.AppImage /usr/local/bin/dockie
+$ sudo cp ./dockie-x86_64.AppImage /usr/local/bin/dockie
 ```
 
-or, if you don't have root privileges
+or, if you don't have root privileges and `$HOME/bin` is inside your `PATH` variable:
 
 ```
-$ cp ./dockie-x86_64.AppImage "$HOME/.local/bin/dockie"
+$ cp ./dockie-x86_64.AppImage "$HOME/bin/dockie"
+
 ```
 
 or use it directly with
@@ -69,62 +69,30 @@ If you want to have the man page available, you can do it with
     >/usr/local/share/man/man1/dockie.1
 ```
 
-## All architectures
-
-### Install PRoot
-
-Dockie uses PRoot to execute commands inside the guests, to install it:
-
-* If you are using Android/Termux:
-
-```
-$ pkg install proot
-```
-
-* If you are using Ubuntu/Debian based:
-
-```
-# apt install proot
-```
-
-* If you are using Arch based:
-
-```
-$ git clone https://aur.archlinux.org/proot.git
-$ cd proot
-$ makepkg -si
-```
-
-* Other distros: get the latest proot pre-compiled binary from [their website](https://proot-me.github.io/#downloads) and copy it somewhere in your PATH (e.g. `/usr/local/bin`).
-
-
-### Install dockie
+## Build AppImage from source
 
 ```
 $ git clone https://github.com/cristianrz/dockie.git
 $ cd dockie
-$ ./configure
-$ make
+$ ./build
 ```
-
-During the `./configure` step, you can decide whether you will use the LXC image server or the Docker Hub.
 
 Now you can 
 
 ```
-# cp ./dockie /usr/local/bin/dockie
+# cp ./dockie-x86_64.AppImage /usr/local/bin/dockie
 ```
 
 or, if you don't have root privileges
 
 ```
-$ cp ./dockie "$HOME/.local/bin/dockie"
+$ cp ./dockie-x86_64.AppImage "$HOME/bin/dockie"
 ```
 
 or use it directly with
 
 ```
-$ ./dockie
+$ ./dockie-x86_64.AppImage
 ```
 
 # Usage
@@ -153,8 +121,10 @@ $
 You can find what images are available depending on which version of Dockie you are using:
 
 ```
-$ dockie search
-https://images.linuxcontainers.org/images
+$ dockie search alpine
+You can open
+	https://hub.docker.com/search?q=alpine&type=image
+on your favorite browser
 ```
 
 The previous command will point you to the URL from where Dockie is pulling the images. You can check the available images from the browser. 
