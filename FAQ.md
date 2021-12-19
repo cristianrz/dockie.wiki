@@ -22,6 +22,10 @@ The functionality of Dockie is a subset of Docker's. You have less commands and 
 
 It's less bloated and it does not depend on Python.
 
+## How is this different from Podman
+
+Podman is great, but you still need root privileges to install it. Besides it uses `kernel.unprivileged_userns_clone` which I am not a fan of.
+
 ## Chroot is not as safe as Docker, you can easily get out of a chroot
 
 Docker is not safe to start with (at least not as safe as a VM). I leave as an exercise to the reader to google why. Having that in mind, you are right, chroot and therefore PRoot are not secure, and they were never meant to be. If you are looking for security Dockie might not be for you.
