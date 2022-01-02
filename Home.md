@@ -74,7 +74,7 @@ If you want to have the man page available, you can do it with
 ```
 $ git clone https://github.com/cristianrz/dockie.git
 $ cd dockie
-$ ./build
+$ sh build.sh
 ```
 
 Now you can 
@@ -94,6 +94,10 @@ or use it directly with
 ```
 $ ./dockie-x86_64.AppImage
 ```
+
+## No AppImage
+
+After pulling the Dockie repo, `./src` contains all the shell scripts that Dockie uses, if you copy all of these to your PATH you're up and running. In this case you will have to manually download and install PRoot and Graboid.
 
 # Usage
 
