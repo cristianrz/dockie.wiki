@@ -28,7 +28,7 @@ There are two installation methods:
     * glibc (in contrast with, for example, musl).
 
 It embeds PRoot inside the image. If the AppImage does not work for you or you already have PRoot, it's probably better if you use the method below.
-* [Standalone Dockie](https://github.com/cristianrz/dockie/wiki#all-architectures): if you are using Android, a 32-bit processor or any other obscure device/OS, or you don't want to embed PRoot inside Dockie.
+* [Standalone Dockie](https://github.com/cristianrz/dockie/wiki#no-appimage): if you are using Android, a 32-bit processor or any other obscure device/OS, or you don't want to embed PRoot inside Dockie.
 
 ## AppImage (only x86_64)
 
