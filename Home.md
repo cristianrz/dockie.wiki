@@ -5,7 +5,7 @@
 
 # Introduction
 
-Dockie is root file system manager with an interface similar to Docker's. It uses PRoot in the background. It does not require any root privileges and allows you to create, manage and destroy environments easily. Dockie allows downloading images either from the LXC Image Server or from the Docker Hub. You can get an Arch Linux environment and enter it with just:
+Dockie is root file system manager with an interface similar to Docker's. It uses PRoot in the background. It does not require any root privileges and allows you to create, manage and destroy environments easily. Dockie allows downloading images either from the Docker Hub. You can get an Arch Linux environment and enter it with just:
 
 ```
 $ dockie run archlinux:current /bin/bash -l
@@ -111,7 +111,7 @@ $ dockie run --name my_alpine alpine:3.11 /bin/sh -l
 (bdf6d5c8bd01) localhost:~#
 ```
 
-From the previous command, the target image has two parts, `alpine` and `3.11`. The first is the name of the distro. For LXC images, you can find a list of the distros on their [image server](https://images.linuxcontainers.org/images/). `3.11` is the tag of the image, if you [click on the respective image](https://uk.images.linuxcontainers.org/images/alpine/), you can find the different tags.
+From the previous command, the target image has two parts, `alpine` and `3.11`. The first is the name of the distro. `3.11` is the tag of the image, if you [click on the respective image](https://uk.images.linuxcontainers.org/images/alpine/), you can find the different tags.
 
 Now we are inside alpine, lets print something and leave:
 
@@ -171,24 +171,6 @@ $ dockie image rm alpine:3.11
 $ dockie image rm voidlinux:current
 ```
 
-## GUI apps
-
-Some distros, like Alpine, allow running GUI software under Dockie.
-
-Let's first create an Alpine guest and install Firefox and some fonts:
-
-```
-$ dockie run alpine:3.11
-2ac812ebb828
-$ dockie exec 2ac812ebb828 /sbin/apk add firefox-esr ttf-ubuntu-font-family
-```
-
-Now run Firefox:
-
-```
-$ dockie exec -g 2ac812ebb828 /usr/bin/firefox
-```
-
 ## Other commands
 
 Also, other commonly Docker subcommands are available:
@@ -202,7 +184,6 @@ Also, other commonly Docker subcommands are available:
 | `pull`      | Pull an image                          |
 | `rm`        | Remove one or more root filesystems    |
 | `run`       | Run a command in a new root filesystem |
-| `search`    | Search the image server for new images |
 
 For more information on a command:
 
